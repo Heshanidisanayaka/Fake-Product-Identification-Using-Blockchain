@@ -1,0 +1,32 @@
+{
+  "31337": {
+    "central": {
+      "address": "0xdcC2757678857B52595a711CB02f5EA669157DDF"
+    }
+  },
+  "1337": {
+    "central": {
+      "address": "0xdcC2757678857B52595a711CB02f5EA669157DDF"
+    }
+  },
+  "5777": {
+    "central": {
+      "address": "0xdcC2757678857B52595a711CB02f5EA669157DDF"
+    }
+  },
+  "11155111": {
+    "central": {
+      "address": "0xdcC2757678857B52595a711CB02f5EA669157DDF"
+    }
+  },
+  "5": {
+    "central": {
+      "address": "0xdcC2757678857B52595a711CB02f5EA669157DDF"
+    }
+  },
+  "80001": {
+    "central": {
+      "address": "0xdcC2757678857B52595a711CB02f5EA669157DDF"
+    }
+  }
+}
